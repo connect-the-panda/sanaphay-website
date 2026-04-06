@@ -1,0 +1,321 @@
+/* === NOTION-INSPIRED THEME FOR PAPERMOD === */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* --- Core Variables (Light Mode) --- */
+:root {
+  --theme: #ffffff;
+  --entry: #f6f5f4;
+  --primary: rgba(0,0,0,0.95);
+  --secondary: #615d59;
+  --tertiary: #a39e98;
+  --content: #31302e;
+  --border: rgba(0,0,0,0.1);
+  --code-bg: rgba(0,0,0,0.04);
+  --hljs-bg: #f6f5f4;
+  --gap: 24px;
+  --radius: 4px;
+}
+
+/* --- Dark Mode --- */
+html[data-theme="dark"], [data-theme="dark"] {
+  --theme: #191816;
+  --entry: #211f1c;
+  --primary: rgba(255,255,255,0.92);
+  --secondary: #a39e98;
+  --tertiary: #615d59;
+  --content: #d4cfc9;
+  --border: rgba(255,255,255,0.1);
+  --code-bg: rgba(255,255,255,0.06);
+  --hljs-bg: #211f1c;
+}
+
+/* --- Base Typography --- */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--primary);
+  background: var(--theme);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Headings --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: #31302e;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 {
+  color: rgba(255,255,255,0.92);
+}
+
+h1 { font-size: 2.25rem; letter-spacing: -0.04em; }
+h2 { font-size: 1.75rem; letter-spacing: -0.03em; }
+h3 { font-size: 1.35rem; letter-spacing: -0.02em; }
+
+/* --- Links --- */
+a { color: #0075de; text-decoration: none; }
+a:hover { color: #005bab; text-decoration: underline; }
+[data-theme="dark"] a { color: #5499e8; }
+[data-theme="dark"] a:hover { color: #97c1f5; }
+
+/* --- Navigation --- */
+.nav-wrapper {
+  background: var(--theme);
+  border-bottom: 1px solid var(--border);
+}
+
+#top-link {
+  background: #0075de;
+  color: white;
+  border-radius: 4px;
+}
+
+/* --- Homepage Hero --- */
+.home-info-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #31302e;
+  margin-bottom: 16px;
+}
+
+[data-theme="dark"] .home-info-content h1 {
+  color: rgba(255,255,255,0.92);
+}
+
+.home-info-content p {
+  font-size: 1.1rem;
+  color: #615d59;
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+[data-theme="dark"] .home-info-content p {
+  color: #a39e98;
+}
+
+/* --- Post Cards / Entries --- */
+.post-entry {
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 24px;
+  transition: box-shadow 0.15s ease, transform 0.1s ease;
+  box-shadow:
+    rgba(0,0,0,0.04) 0px 1px 2px,
+    rgba(0,0,0,0.02) 0px 2px 4px;
+}
+
+.post-entry:hover {
+  box-shadow:
+    rgba(0,0,0,0.08) 0px 2px 6px,
+    rgba(0,0,0,0.04) 0px 4px 12px;
+  transform: translateY(-1px);
+}
+
+.post-entry .entry-header h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #31302e;
+}
+
+[data-theme="dark"] .post-entry .entry-header h2 {
+  color: rgba(255,255,255,0.9);
+}
+
+.post-entry .entry-content p {
+  color: #615d59;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+[data-theme="dark"] .post-entry .entry-content p {
+  color: #a39e98;
+}
+
+.entry-footer {
+  font-size: 0.8rem;
+  color: #a39e98;
+  font-weight: 500;
+}
+
+/* --- Post / Page Body --- */
+.post-content {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #31302e;
+}
+
+[data-theme="dark"] .post-content {
+  color: #d4cfc9;
+}
+
+.post-content p {
+  margin-bottom: 1.3em;
+}
+
+.post-content blockquote {
+  border-left: 3px solid rgba(0,0,0,0.15);
+  padding-left: 1em;
+  color: #615d59;
+  font-style: italic;
+}
+
+[data-theme="dark"] .post-content blockquote {
+  border-left-color: rgba(255,255,255,0.15);
+  color: #a39e98;
+}
+
+/* --- Post Header --- */
+.post-title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #31302e;
+  line-height: 1.15;
+}
+
+[data-theme="dark"] .post-title {
+  color: rgba(255,255,255,0.92);
+}
+
+.post-meta {
+  color: #a39e98;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* --- Breadcrumbs --- */
+.breadcrumbs {
+  font-size: 0.82rem;
+  color: #a39e98;
+}
+
+/* --- Code --- */
+code {
+  background: var(--code-bg);
+  border-radius: 3px;
+  padding: 2px 5px;
+  font-size: 0.88em;
+  color: #31302e;
+}
+
+[data-theme="dark"] code { color: #d4cfc9; }
+
+pre {
+  background: var(--hljs-bg) !important;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+
+/* --- Footer --- */
+.footer {
+  border-top: 1px solid var(--border);
+  color: #a39e98;
+  font-size: 0.82rem;
+}
+
+/* --- Contact Form --- */
+form input, form select, form textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid rgba(0,0,0,0.15);
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #31302e;
+  margin-top: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+  outline: none;
+  border-color: #0075de;
+  box-shadow: 0 0 0 2px rgba(0,117,222,0.12);
+}
+
+[data-theme="dark"] form input, [data-theme="dark"] form select, [data-theme="dark"] form textarea {
+  background: #211f1c;
+  border-color: rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.92);
+}
+
+form button[type="submit"] {
+  background: #0075de;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+form button[type="submit"]:hover { background: #005bab; }
+form button[type="submit"]:active { transform: scale(0.97); }
+/* Keep nav links neutral, not blue */
+.nav a {
+  color: var(--primary);
+}
+
+.nav a:hover {
+  color: #0075de;
+}
+/* Move dark mode toggle to the right side of the nav */
+header {
+  position: relative;
+}
+
+#theme-toggle {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+/* Fix dark mode text legibility */
+body[data-theme="dark"] .post-entry .entry-header h2,
+body[data-theme="dark"] .post-entry h2,
+[data-theme="dark"] .post-entry .entry-header h2,
+[data-theme="dark"] .post-entry h2 {
+  color: #f0ece6 !important;
+}
+
+body[data-theme="dark"] .post-entry .entry-content p,
+[data-theme="dark"] .post-entry .entry-content p {
+  color: #c4bfb9 !important;
+}
+
+/* Also lighten the dark card background slightly for contrast */
+[data-theme="dark"] .post-entry {
+  background: #2a2825 !important;
+  border-color: rgba(255,255,255,0.12) !important;
+}
+/* Nuclear dark mode title fix — covers all possible selectors */
+html[data-theme="dark"] .post-entry .entry-header h2,
+html[data-theme="dark"] .post-entry h2,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h3 {
+  color: #f0ece6 !important;
+}
+
+html[data-theme="dark"] .post-entry {
+  background: #2a2825 !important;
+  border-color: rgba(255,255,255,0.12) !important;
+}
+
+html[data-theme="dark"] .post-entry .entry-content p {
+  color: #c4bfb9 !important;
+}
