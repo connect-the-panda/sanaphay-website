@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sanaphay</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Sanaphay</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 05 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Your post title here</title>
+      <link>http://localhost:1313/blog/my-first-post/</link>
+      <pubDate>Sun, 05 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-first-post/</guid>
+      <description>&lt;p&gt;Your post content here.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;m Sanaphay Rattanavong, a Toronto-based writer and writing educator working at the intersection of culture, technology, and social analysis.&lt;/p&gt;
+&lt;p&gt;My writing draws on a background in journalism, arts, and science to connect unexpected dots — personal experience to systemic patterns, abstract ideas to lived reality. I&amp;rsquo;ve been supported by grants from the Walker Art Center and the Minnesota State Arts Board, and my work spans freelance articles, essays, newsletters, and long-form research.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>http://localhost:1313/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/contact/</guid>
+      <description>&lt;p&gt;Whether you&amp;rsquo;re an editor with a pitch opportunity or a student looking for writing support, I&amp;rsquo;d love to hear from you.&lt;/p&gt;
+&lt;form action=&#34;https://formspree.io/f/xojpyqpo&#34; method=&#34;POST&#34;&gt;
+  &lt;p&gt;
+    &lt;label&gt;Name&lt;br&gt;
+    &lt;input type=&#34;text&#34; name=&#34;name&#34;&gt;&lt;/label&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label&gt;Email&lt;br&gt;
+    &lt;input type=&#34;email&#34; name=&#34;email&#34;&gt;&lt;/label&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label&gt;I&#39;m contacting about:&lt;br&gt;
+    &lt;select name=&#34;inquiry_type&#34;&gt;
+      &lt;option value=&#34;editorial&#34;&gt;Editorial / writing inquiry&lt;/option&gt;
+      &lt;option value=&#34;tutoring&#34;&gt;Tutoring inquiry&lt;/option&gt;
+      &lt;option value=&#34;other&#34;&gt;Other&lt;/option&gt;
+    &lt;/select&gt;&lt;/label&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label&gt;Message&lt;br&gt;
+    &lt;textarea name=&#34;message&#34; rows=&#34;6&#34;&gt;&lt;/textarea&gt;&lt;/label&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;button type=&#34;submit&#34;&gt;Send message&lt;/button&gt;
+  &lt;/p&gt;
+&lt;/form&gt;</description>
+    </item>
+    <item>
+      <title>Tutoring</title>
+      <link>http://localhost:1313/tutoring/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tutoring/</guid>
+      <description>&lt;p&gt;## Who I Work With&lt;/p&gt;
+&lt;p&gt;I offer one-on-one writing support for university students, adult learners, and multilingual writers who want to become stronger, more confident communicators. Whether you&amp;rsquo;re working on an essay, a cover letter, a personal statement, or just trying to get your ideas onto the page more clearly, I can help.&lt;/p&gt;
+&lt;p&gt;## What We Work On&lt;/p&gt;
+&lt;p&gt;Sessions are tailored to what you need, but common areas include:&lt;/p&gt;
+&lt;p&gt;- **Structure and organization** — making sure your argument flows logically from start to finish&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

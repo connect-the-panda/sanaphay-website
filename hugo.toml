@@ -1,0 +1,42 @@
+baseURL = "https://sanaphay.com/"
+languageCode = "en-us"
+title = "Sanaphay"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  author = "Sanaphay"
+  description = "Freelance writer and writing educator"
+  homeInfoParams = { Title = "Hi, I'm Sanaphay", Content = "Freelance writer and writing educator. I write about culture, literacy, and clear thinking — and I help students and adult learners become stronger, more confident writers." }
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+[[menus.main]]
+  name = "Writing"
+  url = "/writing/"
+  weight = 1
+
+[[menus.main]]
+  name = "Tutoring"
+  url = "/tutoring/"
+  weight = 2
+
+[[menus.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 3
+
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 4
+
+[[menus.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 5
+  [markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
