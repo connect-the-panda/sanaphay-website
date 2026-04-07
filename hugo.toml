@@ -7,10 +7,17 @@ paginate = 10
 [params]
   author = "Sanaphay"
   description = "Freelance writer and writing educator"
-  homeInfoParams = { Title = "Hi, I'm Sanaphay", Content = "Freelance writer and writing educator. I write about culture, literacy, and clear thinking — and I help students and adult learners become stronger, more confident writers." }
+  profileMode.enabled = true
+  profileMode.title = "Hi, I'm Sanaphay"
+  profileMode.subtitle = "Freelance writer and writing educator. I write about culture, literacy, and clear thinking — and I help students and adult learners become stronger, more confident writers."
+  profileMode.imageUrl = "images/profile.jpg"
+  profileMode.imageTitle = "Sanaphay Rattanavong"
+  profileMode.imageWidth = 120
+  profileMode.imageHeight = 120
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
+  mainSections = ["blog"]
 
 [[menus.main]]
   name = "Writing"

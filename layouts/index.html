@@ -1,0 +1,31 @@
+{{- define "main" }}
+<div class="profile">
+  {{- with site.Params.profileMode }}
+  <div class="profile_inner">
+    {{- if .imageUrl }}
+    <img src="{{ .imageUrl | absURL }}" alt="{{ $.Site.Title }}"
+      width="{{ .imageWidth | default 120 }}" height="{{ .imageHeight | default 120 }}" />
+    {{- end }}
+    <h1>{{ .title | markdownify }}</h1>
+    {{- with .subtitle }}<span>{{ . | markdownify }}</span>{{- end }}
+  </div>
+  {{- end }}
+</div>
+
+<div class="posts-section">
+  {{- range where site.RegularPages "Section" "blog" }}
+  <article class="post-entry">
+    <header class="entry-header">
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+    </header>
+    <div class="entry-content">
+      <p>{{ .Summary }}</p>
+    </div>
+    <footer class="entry-footer">
+      <span>{{ .Date.Format "January 2, 2006" }}</span>
+      {{- if .ReadingTime }} &middot; {{ .ReadingTime }} min read{{- end }}
+    </footer>
+  </article>
+  {{- end }}
+</div>
+{{- end }}

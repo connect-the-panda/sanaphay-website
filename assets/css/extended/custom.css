@@ -319,3 +319,18 @@ html[data-theme="dark"] .post-entry {
 html[data-theme="dark"] .post-entry .entry-content p {
   color: #c4bfb9 !important;
 }
+/* Homepage posts section */
+.posts-section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+/* Show full subtitle on homepage */
+.profile_inner span {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+  max-width: 600px;
+  display: block;
+  text-align: center;
+}
