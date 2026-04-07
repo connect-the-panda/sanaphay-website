@@ -389,3 +389,41 @@ html[data-theme="dark"] .post-entry .entry-content p {
 [data-theme="dark"] .post-entry .entry-header a:hover {
   color: #d1d5db;
 }
+/* =====================
+   Layout & spacing
+   ===================== */
+
+/* Remove pink border / tighten body */
+body {
+  background-color: #f7f6f3;
+  margin: 0;
+}
+
+/* Tighten hero section */
+.profile {
+  padding: 40px 20px 20px;
+}
+
+.profile_inner {
+  gap: 12px;
+}
+
+/* Tighten gap between hero and blog posts */
+.posts-section {
+  margin-top: 16px;
+}
+
+/* Hide reading time / author on non-blog pages */
+.post-meta {
+  display: none;
+}
+
+/* Better breadcrumb link color */
+.breadcrumbs a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  color: #6b7280;
+}
