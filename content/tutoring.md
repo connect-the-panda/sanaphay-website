@@ -6,7 +6,7 @@ title: "Tutoring"
 
 
 
-\## Who I Work With
+## Who I Work With
 
 
 
@@ -14,7 +14,7 @@ I offer one-on-one writing support for university students, adult learners, and 
 
 
 
-\## What We Work On
+## What We Work On
 
 
 
@@ -22,19 +22,19 @@ Sessions are tailored to what you need, but common areas include:
 
 
 
-\- \*\*Structure and organization\*\* — making sure your argument flows logically from start to finish
+- **Structure and organization** — making sure your argument flows logically from start to finish
 
-\- \*\*Clarity and word choice\*\* — saying what you mean without unnecessary complexity
+- **Clarity and word choice** — saying what you mean without unnecessary complexity
 
-\- \*\*Revision strategies\*\* — learning to read and improve your own drafts
+- **Revision strategies** — learning to read and improve your own drafts
 
-\- \*\*Argument and analysis\*\* — building and supporting a clear position
+- **Argument and analysis** — building and supporting a clear position
 
-\- \*\*Writing confidence\*\* — especially for those who find writing stressful or who write in their second language
+- **Writing confidence** — especially for those who find writing stressful or who write in their second language
 
 
 
-\## How It Works
+## How It Works
 
 
 
@@ -42,7 +42,7 @@ Sessions are held online, one-on-one, and scheduled around your availability. We
 
 
 
-\## Rates
+## Rates
 
 
 
@@ -50,9 +50,9 @@ Please get in touch for current rates and availability. I'm happy to discuss you
 
 
 
-\## Get in Touch
+## Get in Touch
 
 
 
-Ready to work together, or have questions? \[Contact me here](/contact/).
+Ready to work together, or have questions? [Contact me here](/contact/).
 

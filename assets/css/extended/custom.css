@@ -334,3 +334,58 @@ html[data-theme="dark"] .post-entry .entry-content p {
   display: block;
   text-align: center;
 }
+/* =====================
+   Nav refinements
+   ===================== */
+
+/* Nav link base style */
+.nav a {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Nav link hover */
+.nav a:hover {
+  color: #111827;
+  border-bottom-color: #111827;
+}
+
+/* Active page */
+.nav a.active {
+  color: #111827;
+  border-bottom-color: #111827;
+}
+
+/* Dark mode nav */
+[data-theme="dark"] .nav a {
+  color: #9ca3af;
+}
+
+[data-theme="dark"] .nav a:hover,
+[data-theme="dark"] .nav a.active {
+  color: #f3f4f6;
+  border-bottom-color: #f3f4f6;
+}
+
+/* Fix blog post title link color */
+.post-entry .entry-header a {
+  color: #111827;
+  text-decoration: none;
+}
+
+.post-entry .entry-header a:hover {
+  color: #4b5563;
+}
+
+[data-theme="dark"] .post-entry .entry-header a {
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] .post-entry .entry-header a:hover {
+  color: #d1d5db;
+}
