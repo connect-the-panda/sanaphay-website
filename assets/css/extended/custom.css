@@ -533,3 +533,7 @@ body {
 [data-theme="dark"] .post-content a {
   color: var(--brand-blue-light);
 }
+/* Dark mode typewriter logo */
+[data-theme="dark"] .logo img {
+  content: url("/images/typewriter-white.svg");
+}

@@ -6,6 +6,9 @@ paginate = 10
 
 [params]
   author = "Sanaphay"
+  label.text = "Sanaphay"
+  label.icon = "/images/typewriter-black.svg"
+  label.iconHeight = 30
   description = "Freelance writer and writing educator"
   profileMode.enabled = true
   profileMode.title = "Hi, I'm Sanaphay"
@@ -18,6 +21,12 @@ paginate = 10
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   mainSections = ["blog"]
+
+[params.assets]
+  favicon = "favicon.svg"
+  favicon16x16 = "favicon-16x16.png"
+  favicon32x32 = "favicon-32x32.png"
+  apple_touch_icon = "apple-touch-icon.png"
 
 [[menus.main]]
   name = "Writing"
