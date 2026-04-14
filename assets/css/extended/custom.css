@@ -5,16 +5,18 @@
 /* --- Core Variables (Light Mode) --- */
 :root {
   --theme: #ffffff;
-  --entry: #f6f5f4;
-  --primary: rgba(0,0,0,0.95);
+  --entry: #f8f8f8;
+  --primary: #202020;
   --secondary: #615d59;
   --tertiary: #a39e98;
-  --content: #31302e;
+  --content: #202020;
   --border: rgba(0,0,0,0.1);
   --code-bg: rgba(0,0,0,0.04);
-  --hljs-bg: #f6f5f4;
+  --hljs-bg: #f8f8f8;
   --gap: 24px;
   --radius: 4px;
+  --brand-blue: #0170C0;
+  --brand-blue-light: #2292D3;
 }
 
 /* --- Dark Mode --- */
@@ -351,14 +353,14 @@ html[data-theme="dark"] .post-entry .entry-content p {
 
 /* Nav link hover */
 .nav a:hover {
-  color: #111827;
-  border-bottom-color: #111827;
+  color: #0170C0;;
+  border-bottom-color: #0170C0;;
 }
 
 /* Active page */
 .nav a.active {
-  color: #111827;
-  border-bottom-color: #111827;
+  color: #0170C0;;
+  border-bottom-color: #0170C0;;
 }
 
 /* Dark mode nav */
@@ -374,7 +376,7 @@ html[data-theme="dark"] .post-entry .entry-content p {
 
 /* Fix blog post title link color */
 .post-entry .entry-header a {
-  color: #111827;
+  color: #0170C0;;
   text-decoration: none;
 }
 
@@ -448,7 +450,7 @@ body {
 .post-content h2 {
   font-size: 1.25rem;
   font-weight: 600;
-  color: #111827;
+  color: #0170C0;;
   margin-top: 2rem;
   margin-bottom: 0.5rem;
   padding-bottom: 0.25rem;
@@ -488,4 +490,46 @@ body {
 
 [data-theme="dark"] .post-content h3 {
   color: #d1d5db;
+}
+/* =====================
+   Brand color accents
+   ===================== */
+
+/* Nav link hover and active */
+.nav a:hover,
+.nav a.active {
+  color: var(--brand-blue) !important;
+  border-bottom-color: var(--brand-blue) !important;
+}
+
+/* Blog post title link hover */
+.post-entry .entry-header a:hover {
+  color: var(--brand-blue) !important;
+}
+
+/* Breadcrumb links */
+.breadcrumbs a:hover {
+  color: var(--brand-blue);
+}
+
+/* In-content links */
+.post-content a {
+  color: var(--brand-blue);
+  text-decoration: underline;
+  text-decoration-color: rgba(1, 112, 192, 0.3);
+}
+
+.post-content a:hover {
+  color: var(--brand-blue-light);
+}
+
+/* Dark mode adjustments */
+[data-theme="dark"] .nav a:hover,
+[data-theme="dark"] .nav a.active {
+  color: var(--brand-blue-light) !important;
+  border-bottom-color: var(--brand-blue-light) !important;
+}
+
+[data-theme="dark"] .post-content a {
+  color: var(--brand-blue-light);
 }
